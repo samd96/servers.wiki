@@ -1,6 +1,6 @@
 # Preface
 
-All calls made to the WebSocket will contain JSON format data, this data should create, when parsed, an associative array containing, at minimum, a key called "action".
+All messages sent to and/or from the WebSocket server must contain JSON format data, this data should create, when parsed, an associative array containing, at minimum, a key called "action".
 
 # Server -> Client
 
