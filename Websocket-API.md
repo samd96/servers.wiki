@@ -6,7 +6,6 @@ All calls made to the WebSocket will contain JSON format data, this data should 
 
 ## action: error
 **Other attributes: error**
-### Values for error:
-INVALID_JSON_FORMAT_RECEIVED
+_error = INVALID_JSON_FORMAT_RECEIVED_
 
 # Client -> Server
