@@ -1,5 +1,3 @@
-# Description
-
 # Posible values of "error"
 
 _error = INVALID_JSON_FORMAT_RECEIVED_ - This error is sent when...  
