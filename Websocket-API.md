@@ -4,7 +4,7 @@ All messages sent to and/or from the WebSocket server must contain JSON format d
 
 # Server -> Client
 
-## [action: error](https://github.com/samd96/servers/wiki/Server----Client---action:-error)
+## action: error
 **Other attributes: [error](https://github.com/samd96/servers/wiki/Server----Client---action:-error#posible-values-of-error)** 
 
 
