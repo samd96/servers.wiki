@@ -8,5 +8,8 @@ All messages sent to and/or from the WebSocket server must contain JSON format d
 **Other attributes: 
 [error](https://github.com/samd96/servers/wiki/Server-to-client-%7C%7C-action:-error#posible-values-of-error)** 
 
+## action: signinsuccess
+**Other attributes:
+rooms**
 
 # Client -> Server
