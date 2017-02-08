@@ -10,6 +10,6 @@ All messages sent to and/or from the WebSocket server must contain JSON format d
 
 ## action: signinsuccess
 **Other attributes:
-rooms**
+rooms, token, cert**
 
 # Client -> Server
