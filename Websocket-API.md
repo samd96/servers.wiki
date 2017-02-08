@@ -13,3 +13,7 @@ All messages sent to and/or from the WebSocket server must contain JSON format d
 rooms, token, cert**
 
 # Client -> Server
+
+## action: signin
+**Other attributes:
+username, password**  
