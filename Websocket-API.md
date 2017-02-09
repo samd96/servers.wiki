@@ -6,12 +6,12 @@ All messages sent to and/or from the WebSocket server must contain JSON format d
 
 ## action: error
 **Other attributes: 
-[error](https://github.com/samd96/servers/wiki/Server-to-client-%7C%7C-action:-error#posible-values-of-error)** 
+[error](https://github.com/samd96/servers/wiki/Server-to-client-%7C%7C-action:-error#posible-values-of-error)**   
 Sent when the server encounters some sort of error, the value of "error" indicates what this error is.  
 
 ## action: signinsuccess
 **Other attributes:
-rooms, token, cert**
+rooms, token, cert**   
 Sent when a users signin details have been verified against stored credentials. This message should initiate removal of the users signin details from the client.  
 
 ## action: signinfailiure
