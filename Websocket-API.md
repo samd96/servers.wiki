@@ -19,7 +19,7 @@ Sent when a users signin details have not been verified against stored credentia
 
 ## action: message
 **Other attributes: 
-sender, message, time**
+sender, message, time**   
 Sent when a message has been sent to a room that the user is in. 
 
 # Client -> Server
