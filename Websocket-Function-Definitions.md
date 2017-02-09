@@ -8,7 +8,7 @@ This function is called whenever a new websocket is created. This is also where 
 
 _signedin : false_ - This indicates whether the user on this connection has been authenticated or not.  
 _isadmin: false_  - This indicates whether the user has permissions to form particular functions (i.e. adding rooms).  
-_rooms: []_  - This is an array containing all of the room IDs that the user is part of, this is used for clean up on disconnection.  
+_rooms: [ ]_  - This is an array containing all of the room IDs that the user is part of, this is used for clean up on disconnection.  
 
 ## clientLeft
 
