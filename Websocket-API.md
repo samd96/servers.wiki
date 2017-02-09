@@ -25,3 +25,7 @@ username, password**
 ## action: sendmessage
 **Other attributes: 
 room, message**
+
+## action: leaveroom
+**Other attributes: 
+room**
