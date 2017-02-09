@@ -12,8 +12,16 @@ All messages sent to and/or from the WebSocket server must contain JSON format d
 **Other attributes:
 rooms, token, cert**
 
+## action: message
+**Other attributes: 
+sender, message, time**
+
 # Client -> Server
 
 ## action: signin
 **Other attributes:
 username, password**  
+
+## action: sendmessage
+**Other attributes: 
+room, message**
