@@ -14,9 +14,6 @@ Sent when the server encounters some sort of error, the value of "error" indicat
 rooms, token, cert**   
 Sent when a users signin details have been verified against stored credentials. This message should initiate removal of the users signin details from the client.  
 
-## action: signinfailiure
-Sent when a users signin details have not been verified against stored credentials. This message should initiate a new attempt to signin on the client side.
-
 ## action: message
 **Other attributes: 
 sender, message, time**   
@@ -34,4 +31,8 @@ room, message**
 
 ## action: leaveroom
 **Other attributes: 
+room**
+
+## action: joinroom
+**Other attributes:
 room**
