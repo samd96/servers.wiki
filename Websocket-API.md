@@ -23,7 +23,7 @@ Sent when a message has been sent to a room that the user is in.
 
 ## action: signin
 **Other attributes:
-username, password**  
+token**  
 
 ## action: sendmessage
 **Other attributes: 
